@@ -1,0 +1,6 @@
+.env
+config.local.php
+*.log
+/images/*.jpg
+/images/*.png
+/images/*.gif
